@@ -19,7 +19,7 @@
 
   * <details><summary>Reverse Engineering</summary>
 
-      * [[--]]
+      * [[Quantum Scrambler]]
   </details>
 
   * <details><summary>Forensics</summary>
