@@ -72,7 +72,7 @@
 
   * <details><summary>Crypto</summary>
 
-      * [[--]]
+      * [[Bits of Space]]
   </details>
 
   * <details><summary>Scripting</summary>
