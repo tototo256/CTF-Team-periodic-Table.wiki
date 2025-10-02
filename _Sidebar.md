@@ -45,29 +45,43 @@
 
   * <details><summary>Misc</summary>
 
-      * [[--]]
+      * [[Tribble with my Skin]]
+      * [[OK BOOMER]]
+      * [[BigMak]]
+      * [[the poop challange]]
   </details>
 
   * <details><summary>Web</summary>
 
       * [[Lunar Auth]]
       * [[Intergalactic Webhook Service]]
+      * [[Lunar Shop]]
       * [[Lunar File Invasion]]
   </details>
 
   * <details><summary>Re</summary>
 
-      * [[--]]
+      * [[BASEic]]
+      * [[ExceLLM]]
+      * [[Palatine Pack]]
+      * [[Roman Romance]]
+      * [[Missioncritical1]]
+      * [[Numbers Game]]
+      * [[Pluto Chat]]
+      * [[Warp]]
+      * [[Space Race]]
   </details>
 
   * <details><summary>Forensics</summary>
 
       * [[Pretty Delicious Food]]
+      * [[t0le t0le]]
+      * [[Rocommunications]]
   </details>
 
   * <details><summary>i95</summary>
 
-      * [[--]]
+      * [[Miami]]
   </details>
 
   * <details><summary>Crypto</summary>
@@ -78,17 +92,19 @@
 
   * <details><summary>Scripting</summary>
 
-      * [[--]]
+      * [[Hail Mary]]
   </details>
 
   * <details><summary>Pegasus</summary>
 
-      * [[--]]
+      * [[Can you hEAR me?]]
   </details>
 
   * <details><summary>Pwn</summary>
 
-      * [[--]]
+      * [[AstroJIT AI]]
+      * [[Space is Less Than Ideal]]
+      * [[Space is My Banner]]
   </details>
 
 </div>
