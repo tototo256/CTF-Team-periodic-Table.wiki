@@ -1,12 +1,12 @@
-# gbdコマンド例
+# gdbコマンド例
 ### gbdを立ち上げる方法
 vulnファイルを解析するとき
 ```
-gbd ./vuln
+gdb ./vuln
 ```
 vuln.cファイルを解析するとき
 ```
-gbd vuln.c
+gdb vuln.c
 ```
 
 ### gdbの使用をやめる
