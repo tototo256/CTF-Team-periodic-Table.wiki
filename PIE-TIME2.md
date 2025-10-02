@@ -5,7 +5,7 @@
 vunlの中にあるwin関数とmain関数の間の距離を調べる
 printfの脆弱性Format String Bugで解く（%pでポインタを表示させて現在のアドレスを知り、そこから逆算してそのprintfとmainの距離を調べる）
 
-gdbを使用、gdb ./vuln
+[[gdb]]を使用、gdb ./vuln
 
 call_functionの中のprintf18行目（printf(" enter the address to jump to, ex => 0x12345: ");）の部分をブレークポイントを置いて実行する、そのあとを動かすと保存されたスタックの内容が変わってしまうため
 
