@@ -122,7 +122,7 @@
 </details>
 <details><summary><strong>Web</strong></summary>
 
-  * [[--]]
+  * [[WireShark]]
 </details>
 <details><summary><strong>OSINT</strong></summary>
 
@@ -130,7 +130,8 @@
 </details>
 <details><summary><strong>Forensic</strong></summary>
 
-  * [[--]]
+  * [[exiftool]]
+  * [[binwalk]]
 </details>
 <details><summary><strong>Pwn</strong></summary>
 
@@ -138,11 +139,11 @@
 </details>
 <details><summary><strong>Rev</strong></summary>
 
-  * [[--]]
+  * [[Ghidra]]
 </details>
 <details><summary><strong>Crypto</strong></summary>
 
-  * [[--]]
+  * [[RSA]]
 </details>
 <details><summary><strong>Misc</strong></summary>
 
