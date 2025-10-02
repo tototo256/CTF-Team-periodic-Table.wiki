@@ -18,9 +18,8 @@
 ### **コンテスト別 WriteUp**
 
 <details>
-<summary><strong>CTF WriteUps</strong></summary>
+<summary><strong>PicoCTF 2025</strong></summary>
 
-PicoCTF 2025
 
 Web
 
