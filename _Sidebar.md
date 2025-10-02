@@ -90,7 +90,7 @@
   </details>
 
 </div>
-
+</details>
 -----
 ### **カテゴリ別 脆弱性**
 <details><summary><strong>Web</strong></summary>
