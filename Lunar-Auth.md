@@ -7,7 +7,8 @@ https://comet.sunshinectf.games
 ```
 ### 解き方
 1. URLにアクセスすると以下の文字列が目につく
-```We have amazing auth, no robots are allowed — only admins may dock. Solve the challenge and gain access to the admin portal.
+```
+We have amazing auth, no robots are allowed — only admins may dock. Solve the challenge and gain access to the admin portal.
 ```
 
 2. adminにアクセスしたいので/adminにアクセスしてみる。
