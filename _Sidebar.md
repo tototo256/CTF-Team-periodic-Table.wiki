@@ -30,6 +30,7 @@
 
       * [[Bitlocker-1]]
       * [[Bitlocker-2]]
+      * [[Event-Viewing]]
   </details>
 
   * <details><summary>General Skills</summary>
