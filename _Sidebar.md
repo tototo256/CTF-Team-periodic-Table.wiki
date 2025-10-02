@@ -146,5 +146,5 @@
   * [[--]]
 </details>
 
-
+-----
   * [リポジトリに戻る](https://github.com/tototo256/CTF-Team-periodic-Table/)
