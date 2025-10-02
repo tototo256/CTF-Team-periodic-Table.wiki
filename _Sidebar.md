@@ -73,6 +73,7 @@
   * <details><summary>Crypto</summary>
 
       * [[Bits of Space]]
+      * [[Plutonian Crypto]]
   </details>
 
   * <details><summary>Scripting</summary>
