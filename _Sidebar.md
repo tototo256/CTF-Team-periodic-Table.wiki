@@ -38,7 +38,8 @@
 
   * <details><summary>Binary Exploitation</summary>
 
-      * [[--]]
+      * [[PIE TIME]]
+      * [[PIE TIME2]]
   </details>
 
 </div>
