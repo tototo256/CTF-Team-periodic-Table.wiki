@@ -17,18 +17,23 @@
 -----
 ### **コンテスト別 WriteUp**
 
-  * PicoCTF
 <details>
-  * Web
-  * OSINT
-  * Forensic
-  * Pwn
-  * Rev
-  * Crypto
-<details>
-* [[rsa_oracle]]
-</details>
-  * Misc / PPC|Misc
+<summary><strong>CTF WriteUps</strong></summary>
+
+PicoCTF 2025
+
+Web
+
+]
+
+Cryptography
+
+（ここに他の問題ページへのリンクを追加）
+
+DEF CON CTF 2024
+
+（ここに他のコンテストのカテゴリを追加）
+
 </details>
   * [[Sunshine CTF]]
 
