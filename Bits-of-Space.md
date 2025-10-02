@@ -30,4 +30,4 @@ See you next time space cowboy.
 ```
 ### 参考
 
-https://qiita.com/no0m/items/36ecdcbeb392b26399e4
+[CBC Bit-Flipping Attack #CTF - Qiita](https://qiita.com/no0m/items/36ecdcbeb392b26399e4)
