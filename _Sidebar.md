@@ -20,6 +20,7 @@
   * <details><summary>Reverse Engineering</summary>
 
       * [[Quantum Scrambler]]
+      * [[Flag Hunters]]
   </details>
 
   * <details><summary>Forensics</summary>
