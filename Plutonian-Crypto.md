@@ -12,4 +12,4 @@ nc chal.sunshinectf.games 25403
 ### 解き方
 1. Geminiに聞いたら解けた。
 ### 参考
-https://g.co/gemini/share/7f15f6838b2f
+[‎Gemini - Plutonian Crypto: AES-CTR Replay Attack](https://g.co/gemini/share/7f15f6838b2f)
