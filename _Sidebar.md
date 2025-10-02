@@ -131,7 +131,7 @@
 </details>
 <details><summary><strong>Pwn</strong></summary>
 
-  * [[--]]
+  * [[gdb]]
 </details>
 <details><summary><strong>Rev</strong></summary>
 
