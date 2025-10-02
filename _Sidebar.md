@@ -83,6 +83,7 @@
 
   * <details><summary>Web</summary>
 
+      * [[Lunar Auth]]
       * [[Intergalactic Webhook Service]]
   </details>
 
