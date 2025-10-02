@@ -41,6 +41,8 @@
       * [[PIE TIME]]
       * [[PIE TIME2]]
       * [[Echo Valley]]
+      * [[hash-only-1]]
+      * [[hash-only-2]]
   </details>
 
 </div>
