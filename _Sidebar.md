@@ -7,7 +7,8 @@
 ### **カテゴリ別 WriteUp**
 <details><summary><strong>Web</strong></summary>
 
-  * [[Intergalactic Webhook Service]]
+  * [[Lunar Auth(Sunshine CTF)|Lunar Auth]]
+  * [[Intergalactic Webhook Service(Sunshine CTF)|Intergalactic Webhook Service]]
 </details>
 <details><summary><strong>OSINT</strong></summary>
 
