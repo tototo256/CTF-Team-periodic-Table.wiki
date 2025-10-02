@@ -9,7 +9,7 @@
 
   * <details><summary>Web Exploitation</summary>
 
-      * [[--]]
+      * [[3v@l]]
   </details>
 
   * <details><summary>Cryptography</summary>
