@@ -6,9 +6,12 @@
 
 ### **カテゴリ別 WriteUp**
 
-  * [[Cryptography]]
-  * [[Pwnable]]
-  * [[Forensics]]
+  * [[Web]]
+  * [[OSINT]]
+  * [[Forensic]]
+  * [[Pwn]]
+  * [[Rev]]
+  * [[Crypto]]
   * [[Misc / PPC|Misc]]
 
 -----
