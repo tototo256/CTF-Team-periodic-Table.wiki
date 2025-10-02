@@ -115,7 +115,10 @@
 ### **分野別リンク**
 <details><summary><strong>共通</strong></summary>
 
-  * [[--]]
+  * [[Bash]]
+  * [[echoコマンド|echo]]
+  * [[fileコマンド|file]]
+  * [[stringsコマンド|strings]]
 </details>
 <details><summary><strong>Web</strong></summary>
 
