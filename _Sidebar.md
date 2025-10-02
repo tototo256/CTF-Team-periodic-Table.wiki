@@ -21,6 +21,8 @@
 
       * [[Quantum Scrambler]]
       * [[Flag Hunters]]
+      * [[perplexed]]
+      * [[Tap into Hash]]
   </details>
 
   * <details><summary>Forensics</summary>
