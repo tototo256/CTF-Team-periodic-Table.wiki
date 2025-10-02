@@ -7,7 +7,7 @@
 ### **カテゴリ別 WriteUp**
 <details><summary><strong>Web</strong></summary>
 
-  * [[--]]
+  * [[Intergalactic Webhook Service]]
 </details>
 <details><summary><strong>OSINT</strong></summary>
 
@@ -82,7 +82,7 @@
 
   * <details><summary>Web</summary>
 
-      * [[--]]
+      * [[Intergalactic Webhook Service]]
   </details>
 
   * <details><summary>Re</summary>
