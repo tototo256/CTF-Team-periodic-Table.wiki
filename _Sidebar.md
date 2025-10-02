@@ -17,7 +17,19 @@
 -----
 ### **コンテスト別 WriteUp**
 
-  * [[PicoCTF]]
+  * PicoCTF
+\<details\>
+  * Web
+  * OSINT
+  * Forensic
+  * Pwn
+  * Rev
+  * Crypto
+\<details\>
+* [[rsa_oracle]]
+\<\details\>
+  * Misc / PPC|Misc
+\</details\>
   * [[Sunshine CTF]]
 
 -----
