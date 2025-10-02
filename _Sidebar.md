@@ -3,39 +3,6 @@
   * [[Home]]
 
 -----
-
-### **カテゴリ別 WriteUp**
-<details><summary><strong>Web</strong></summary>
-
-  * [[Lunar Auth(Sunshine CTF)|Lunar Auth]]
-  * [[Intergalactic Webhook Service(Sunshine CTF)|Intergalactic Webhook Service]]
-</details>
-<details><summary><strong>OSINT</strong></summary>
-
-  * [[--]]
-</details>
-<details><summary><strong>Forensic</strong></summary>
-
-  * [[--]]
-</details>
-<details><summary><strong>Pwn</strong></summary>
-
-  * [[--]]
-</details>
-<details><summary><strong>Rev</strong></summary>
-
-  * [[--]]
-</details>
-<details><summary><strong>Crypto</strong></summary>
-
-  * [[--]]
-</details>
-<details><summary><strong>Misc</strong></summary>
-
-  * [[--]]
-</details>
-
------
 ### **コンテスト別 WriteUp**
 
 <details><summary><strong>PicoCTF 2025</strong></summary><div>
@@ -123,6 +90,37 @@
   </details>
 
 </div>
+
+-----
+### **カテゴリ別 脆弱性**
+<details><summary><strong>Web</strong></summary>
+
+  * [[--]]
+</details>
+<details><summary><strong>OSINT</strong></summary>
+
+  * [[--]]
+</details>
+<details><summary><strong>Forensic</strong></summary>
+
+  * [[--]]
+</details>
+<details><summary><strong>Pwn</strong></summary>
+
+  * [[--]]
+</details>
+<details><summary><strong>Rev</strong></summary>
+
+  * [[--]]
+</details>
+<details><summary><strong>Crypto</strong></summary>
+
+  * [[--]]
+</details>
+<details><summary><strong>Misc</strong></summary>
+
+  * [[--]]
+</details>
 
 -----
 ### 🛠️ **ツール・コマンド集**
