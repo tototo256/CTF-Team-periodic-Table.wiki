@@ -158,9 +158,10 @@ Congrats! Here is your flag: picoctf{(省略)}
 
 参考
 
+<!--
 geminiに聞いたやつ　一番理解できた気がする
 https://g.co/gemini/share/f68c547147c4
-その他ブログ
+-->
 https://zenn.dev/tetsurou/articles/6fe4d41a3f6f48#echo-valley---300pt
 ↓solve.pyはここからとってきた
 https://everykalax.hateblo.jp/entry/2025/03/18/084018#Echo-Valley-binary-300
