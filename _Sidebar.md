@@ -95,6 +95,10 @@
 
 -----
 ### **カテゴリ別 脆弱性**
+<details><summary><strong>共通</strong></summary>
+
+  * [[--]]
+</details>
 <details><summary><strong>Web</strong></summary>
 
   * [[--]]
@@ -124,14 +128,5 @@
   * [[--]]
 </details>
 
------
-### 🛠️ **ツール・コマンド集**
-  * [[Ghidra]]
------
-
-### ✨ **Tips & Tricks**
-  * [[よく使うLinuxコマンド|Common-Linux-Commands]]
-
------
 
   * [リポジトリに戻る](https://github.com/tototo256/CTF-Team-periodic-Table/)
