@@ -10,6 +10,7 @@
   * <details><summary>Web Exploitation</summary>
 
       * [[3v@l]]
+      * [[SSTI2]]
   </details>
 
   * <details><summary>Cryptography</summary>
