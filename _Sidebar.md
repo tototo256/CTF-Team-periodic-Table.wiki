@@ -94,7 +94,7 @@
 </details>
 
 -----
-### **カテゴリ別 脆弱性**
+### **分野別リンク**
 <details><summary><strong>共通</strong></summary>
 
   * [[--]]
