@@ -15,7 +15,9 @@
 
   * <details><summary>Level 2</summary>
 
-      * [[--]]
+      * [[Hidden Flag]]
+      * [[Redirect]]
+      * [[HTTP Traffic]]
   </details>
 
   * <details><summary>Level 3</summary>
