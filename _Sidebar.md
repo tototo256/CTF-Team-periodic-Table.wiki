@@ -2,6 +2,7 @@
 
   * [[Home]]
   * [[CTFの問題ジャンル|CTF_Categories]]
+  * [[WriteUpの書き方|How to write WriteUp]] 
 -----
 ### **コンテスト別 WriteUp**
 <details><summary><strong>CpawCTF</strong></summary><div>
