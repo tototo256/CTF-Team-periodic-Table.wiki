@@ -39,7 +39,7 @@
 
   * <details><summary>Cryptography</summary>
 
-      * [[--]]
+      * [[rsa_oracle]]
   </details>
 
   * <details><summary>Reverse Engineering</summary>
