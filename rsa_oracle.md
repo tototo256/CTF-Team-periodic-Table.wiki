@@ -1,4 +1,4 @@
-## PicoCTF2024 rsa_oracle
+# rsa_oracle
 # 概要
 暗号化された暗号文(secret.enc)とパスワード(password.enc)が与えられ、暗号文の内容を見るとOpenSSL のパスワードベース暗号化フォーマット（Salted__ ヘッダ + 8 バイトソルト）で暗号化されていることがわかる。
 
