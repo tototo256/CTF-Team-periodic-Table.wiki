@@ -21,6 +21,7 @@
       * [[Block Cipher]]
       * [[leaf in forest]]
       * [[隠されたフラグ]]
+      * [[Image!]]
   </details>
 
   * <details><summary>Level 3</summary>
