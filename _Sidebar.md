@@ -27,6 +27,7 @@
   * <details><summary>Level 3</summary>
 
       * [[Common World]]
+      * [[Remainder theorem]]
   </details>
 
 </div>
