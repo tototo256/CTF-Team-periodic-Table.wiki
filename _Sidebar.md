@@ -32,7 +32,7 @@
       * [[Common World]]
       * [[Remainder theorem]]
       * [[またやらかした！]]
-      * [[Baby's SQLi - Stage 2-]]
+      * [[Baby's SQLi ‐ Stage 2‐]]
   </details>
 
 </div>
