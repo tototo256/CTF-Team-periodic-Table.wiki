@@ -23,6 +23,7 @@
       * [[隠されたフラグ]]
       * [[Image!]]
       * [[Who am I ?]]
+      * [[reversing easy!]]
   </details>
 
   * <details><summary>Level 3</summary>
