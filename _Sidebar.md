@@ -25,6 +25,7 @@
       * [[Who am I ?]]
       * [[reversing easy!]]
       * [[Baby's SQLi ‐ Stage 1‐]]
+      * [[Can you login?]]
   </details>
 
   * <details><summary>Level 3</summary>
