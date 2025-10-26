@@ -18,6 +18,7 @@
       * [[Hidden Flag]]
       * [[Redirect]]
       * [[HTTP Traffic]]
+      * [[Block Cipher]]
   </details>
 
   * <details><summary>Level 3</summary>
