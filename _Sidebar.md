@@ -30,6 +30,7 @@
 
       * [[Common World]]
       * [[Remainder theorem]]
+      * [[またやらかした！]]
   </details>
 
 </div>
