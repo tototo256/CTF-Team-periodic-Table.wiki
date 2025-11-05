@@ -47,6 +47,7 @@
       * [[SSTI2]]
       * [[Cookie Monster Secret Recipe]]
       * [[Crack the Gate 1]]
+      * [[SSTI1]]
   </details>
 
   * <details><summary>Cryptography</summary>
