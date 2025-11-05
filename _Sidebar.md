@@ -80,6 +80,7 @@
   * <details><summary>Misc</summary>
 
       * [[Binary Search]]
+      * [[Log Hunt]]
   </details>
 
   * <details><summary>Binary Exploitation</summary>
