@@ -45,6 +45,7 @@
 
       * [[3v@l]]
       * [[SSTI2]]
+      * [[Cookie Monster Secret Recipe]]
   </details>
 
   * <details><summary>Cryptography</summary>
