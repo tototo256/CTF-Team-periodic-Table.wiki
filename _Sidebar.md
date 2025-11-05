@@ -72,6 +72,7 @@
       * [[Corrupted file]]
       * [[Flag in Flame]]
       * [[Hidden in plainsight]]
+      * [[Riddle Registry]]
   </details>
 
   * <details><summary>General Skills</summary>
