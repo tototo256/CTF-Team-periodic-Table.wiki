@@ -74,6 +74,7 @@
       * [[Hidden in plainsight]]
       * [[Riddle Registry]]
       * [[Scan Surprise]]
+      * [[Verify]]
   </details>
 
   * <details><summary>General Skills</summary>
