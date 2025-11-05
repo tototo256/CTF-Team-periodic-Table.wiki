@@ -73,6 +73,7 @@
       * [[Flag in Flame]]
       * [[Hidden in plainsight]]
       * [[Riddle Registry]]
+      * [[Scan Surprise]]
   </details>
 
   * <details><summary>General Skills</summary>
