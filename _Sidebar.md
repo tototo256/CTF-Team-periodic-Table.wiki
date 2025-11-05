@@ -71,6 +71,7 @@
       * [[Ph4nt0m 1ntrud3r]]
       * [[Corrupted file]]
       * [[Flag in Flame]]
+      * [[Hidden in plainsight]]
   </details>
 
   * <details><summary>General Skills</summary>
