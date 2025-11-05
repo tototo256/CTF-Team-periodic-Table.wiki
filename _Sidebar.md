@@ -79,7 +79,7 @@
 
   * <details><summary>Misc</summary>
 
-      * [[--]]
+      * [[Binary Search]]
   </details>
 
   * <details><summary>Binary Exploitation</summary>
