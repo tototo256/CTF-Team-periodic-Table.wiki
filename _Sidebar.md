@@ -77,7 +77,7 @@
       * [[Verify]]
   </details>
 
-  * <details><summary>General Skills</summary>
+  * <details><summary>Misc</summary>
 
       * [[--]]
   </details>
